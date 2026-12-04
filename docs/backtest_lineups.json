@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:57:02+00:00",
+  "generated_at": "2026-12-04T15:40:30+00:00",
   "engine_rev": "2e791e3a7cc8c9dc3bdb447ab2d53ba8aa8b70d4",
   "season": "26/27",
   "rounds": [
@@ -7,31 +7,31 @@
       "round": 1,
       "paths": {
         "engine": {
-          "total": 55.0,
-          "starting_points": 46.0,
+          "total": 58.0,
+          "starting_points": 49.0,
           "captain": "Saka",
           "captain_points": 9.0,
           "captain_regret": 2.0,
-          "bench_points": 14.0,
-          "best_possible": 67.0,
-          "capture": 0.821,
+          "bench_points": 15.0,
+          "best_possible": 70.0,
+          "capture": 0.829,
           "blanks": 1,
-          "squad_cost": 995,
+          "squad_cost": 1000,
           "formation": "3-5-2",
           "bench_boost_forecast": 8.1,
           "triple_captain_forecast": 2.9
         },
         "form": {
-          "total": 13.0,
-          "starting_points": 13.0,
-          "captain": "Suzuki",
+          "total": 4.0,
+          "starting_points": 4.0,
+          "captain": "Van Oevelen",
           "captain_points": 0.0,
-          "captain_regret": 9.0,
-          "bench_points": 2.0,
-          "best_possible": 24.0,
-          "capture": 0.542,
+          "captain_regret": 2.0,
+          "bench_points": 0.0,
+          "best_possible": 6.0,
+          "capture": 0.667,
           "blanks": 8,
-          "squad_cost": 895,
+          "squad_cost": 724,
           "formation": "3-4-3",
           "bench_boost_forecast": 0.0,
           "triple_captain_forecast": 0.0
@@ -62,11 +62,11 @@
           "captain": "Mendy",
           "captain_points": 1.0,
           "captain_regret": 9.0,
-          "bench_points": 15.0,
+          "bench_points": 16.0,
           "best_possible": 56.0,
           "capture": 0.625,
           "blanks": 2,
-          "squad_cost": 825,
+          "squad_cost": 830,
           "formation": "5-4-1",
           "bench_boost_forecast": 4.9,
           "triple_captain_forecast": 2.8
@@ -422,50 +422,85 @@
           "triple_captain_forecast": 6.0
         }
       }
+    },
+    {
+      "round": 13,
+      "paths": {
+        "engine": {
+          "total": 55.0,
+          "starting_points": 47.0,
+          "captain": "Haaland",
+          "captain_points": 8.0,
+          "captain_regret": 7.0,
+          "bench_points": 17.0,
+          "best_possible": 73.0,
+          "capture": 0.753,
+          "blanks": 1,
+          "squad_cost": 1000,
+          "formation": "3-4-3",
+          "bench_boost_forecast": 14.9,
+          "triple_captain_forecast": 5.6
+        },
+        "form": {
+          "total": 57.0,
+          "starting_points": 51.0,
+          "captain": "McBurnie",
+          "captain_points": 6.0,
+          "captain_regret": 4.0,
+          "bench_points": 16.0,
+          "best_possible": 71.0,
+          "capture": 0.803,
+          "blanks": 1,
+          "squad_cost": 972,
+          "formation": "3-5-2",
+          "bench_boost_forecast": 11.1,
+          "triple_captain_forecast": 5.2
+        }
+      }
     }
   ],
   "projection_calibration": {
-    "n": 2400,
+    "n": 2600,
     "bands": [
       {
         "low": 1,
         "high": 5,
-        "n": 60,
-        "predicted": 4.992,
-        "actual": 5.85,
-        "gap": 0.858
+        "n": 65,
+        "predicted": 5.003,
+        "actual": 5.631,
+        "gap": 0.627
       },
       {
         "low": 6,
         "high": 10,
-        "n": 60,
+        "n": 65,
         "predicted": 4.302,
-        "actual": 4.783,
-        "gap": 0.482
+        "actual": 4.769,
+        "gap": 0.467
       },
       {
         "low": 11,
         "high": 20,
-        "n": 120,
-        "predicted": 3.958,
-        "actual": 3.883,
-        "gap": -0.075
+        "n": 130,
+        "predicted": 3.964,
+        "actual": 4.015,
+        "gap": 0.052
       },
       {
         "low": 21,
         "high": 50,
-        "n": 360,
-        "predicted": 3.491,
-        "actual": 3.972,
-        "gap": 0.481
+        "n": 390,
+        "predicted": 3.492,
+        "actual": 3.936,
+        "gap": 0.444
       },
       {
         "low": 51,
         "high": 200,
-        "n": 1800,
-        "predicted": 2.659,
-        "actual": 2.942,
-        "gap": 0.283
+        "n": 1950,
+        "predicted": 2.664,
+        "actual": 2.93,
+        "gap": 0.266
       }
     ]
   },
@@ -481,6 +516,7 @@
     9,
     10,
     11,
-    12
+    12,
+    13
   ]
 }

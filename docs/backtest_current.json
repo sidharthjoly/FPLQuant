@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:56:51+00:00",
+  "generated_at": "2026-12-04T15:40:13+00:00",
   "engine_rev": "2e791e3a7cc8c9dc3bdb447ab2d53ba8aa8b70d4",
   "season": "26/27",
   "minutes_model": true,
@@ -10,8 +10,8 @@
       "cold_start": true,
       "scores": {
         "engine": {
-          "mae": 1.6341,
-          "rank_correlation": 0.3832,
+          "mae": 1.6336,
+          "rank_correlation": 0.384,
           "realised_top_11": 48.0
         },
         "rolling_mean": {
@@ -28,7 +28,7 @@
       "scores": {
         "engine": {
           "mae": 1.2771,
-          "rank_correlation": 0.6764,
+          "rank_correlation": 0.6763,
           "realised_top_11": 86.0
         },
         "rolling_mean": {
@@ -95,7 +95,7 @@
       "cold_start": false,
       "scores": {
         "engine": {
-          "mae": 1.1858,
+          "mae": 1.1857,
           "rank_correlation": 0.6874,
           "realised_top_11": 37.0
         },
@@ -113,7 +113,7 @@
       "scores": {
         "engine": {
           "mae": 1.1976,
-          "rank_correlation": 0.6804,
+          "rank_correlation": 0.6803,
           "realised_top_11": 54.0
         },
         "rolling_mean": {
@@ -147,7 +147,7 @@
       "scores": {
         "engine": {
           "mae": 1.073,
-          "rank_correlation": 0.7497,
+          "rank_correlation": 0.7496,
           "realised_top_11": 72.0
         },
         "rolling_mean": {
@@ -180,7 +180,7 @@
       "cold_start": false,
       "scores": {
         "engine": {
-          "mae": 1.2223,
+          "mae": 1.2224,
           "rank_correlation": 0.7116,
           "realised_top_11": 58.0
         },
@@ -207,60 +207,77 @@
           "realised_top_11": 52.0
         }
       }
+    },
+    {
+      "round": 13,
+      "players": 677,
+      "cold_start": false,
+      "scores": {
+        "engine": {
+          "mae": 1.086,
+          "rank_correlation": 0.7345,
+          "realised_top_11": 40.0
+        },
+        "rolling_mean": {
+          "mae": 1.1955,
+          "rank_correlation": 0.6895,
+          "realised_top_11": 37.0
+        }
+      }
     }
   ],
   "start_calibration": {
-    "n": 7301,
+    "n": 7978,
     "bins": [
       {
-        "n": 732,
-        "predicted": 0.0032,
+        "n": 798,
+        "predicted": 0.0031,
         "observed": 0.0
       },
       {
-        "n": 731,
-        "predicted": 0.0053,
-        "observed": 0.0041
+        "n": 798,
+        "predicted": 0.0051,
+        "observed": 0.0038
       },
       {
-        "n": 732,
-        "predicted": 0.0099,
-        "observed": 0.0055
+        "n": 798,
+        "predicted": 0.0095,
+        "observed": 0.0038
       },
       {
-        "n": 730,
-        "predicted": 0.0217,
-        "observed": 0.0329
+        "n": 797,
+        "predicted": 0.0212,
+        "observed": 0.0326
       },
       {
-        "n": 731,
-        "predicted": 0.0641,
-        "observed": 0.0698
+        "n": 798,
+        "predicted": 0.0635,
+        "observed": 0.0764
       },
       {
-        "n": 731,
-        "predicted": 0.163,
+        "n": 798,
+        "predicted": 0.1633,
         "observed": 0.1792
       },
       {
-        "n": 730,
-        "predicted": 0.419,
-        "observed": 0.4082
+        "n": 797,
+        "predicted": 0.4197,
+        "observed": 0.4103
       },
       {
-        "n": 730,
-        "predicted": 0.7356,
-        "observed": 0.774
+        "n": 798,
+        "predicted": 0.7311,
+        "observed": 0.7657
       },
       {
-        "n": 731,
-        "predicted": 0.8874,
-        "observed": 0.8919
+        "n": 798,
+        "predicted": 0.8849,
+        "observed": 0.886
       },
       {
-        "n": 731,
-        "predicted": 0.9461,
-        "observed": 0.9494
+        "n": 798,
+        "predicted": 0.9454,
+        "observed": 0.9511
       }
     ]
   },
@@ -276,6 +293,7 @@
     9,
     10,
     11,
-    12
+    12,
+    13
   ]
 }
